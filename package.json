@@ -1,0 +1,22 @@
+{
+  "name": "dracula-neue-nosferatu",
+  "displayName": "Dracula Neue Pro (Nosferatu)",
+  "description": "Port of facelessuser's Dracula Neue Pro (Nosferatu) color scheme from Sublime Text",
+  "version": "1.0.0",
+  "publisher": "custom",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dracula Neue Pro (Nosferatu)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dracula-neue-nosferatu.json"
+      }
+    ]
+  }
+}
